@@ -85,6 +85,9 @@
     .store-badge { order: 0; width: 300px; position: sticky; top: 7rem; margin-top: var(--space-4); }
   }
 
+  /* Botones lado a lado en "¿Cuándo deberías consultar?" (se puede mover a styles.css) */
+  .cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
+
   /* Frase "Conoce todos nuestros artículos…": a todo el ancho y separada de las cards
      (se puede mover a styles.css) */
   .section__more {
@@ -333,7 +336,10 @@
             <li>Identificar el estado de la piel y las uñas permite elegir mejor el procedimiento.</li>
             <li>Recibir orientación puede ayudar a evitar que el problema vuelva.</li>
           </ul>
-          <a class="btn btn--whatsapp" href="https://wa.me/5353719118?text=%5BPW%5D%20Hola%2C%20quiero%20solicitar%20una%20valoraci%C3%B3n" target="_blank" rel="noopener noreferrer">Solicitar valoración<span class="sr-only"> por WhatsApp (se abre en una pestaña nueva)</span></a>
+          <div class="cta-row">
+            <a class="btn btn--whatsapp" href="https://wa.me/5353719118?text=%5BPW%5D%20Hola%2C%20quiero%20solicitar%20una%20valoraci%C3%B3n" target="_blank" rel="noopener noreferrer">Solicitar valoración<span class="sr-only"> por WhatsApp (se abre en una pestaña nueva)</span></a>
+            <a class="btn btn--outline" href="articles/article_frecuencia_podologica.html">Cada cuánto debo atenderme</a>
+          </div>
         </div>
       </div>
     </div>
@@ -464,6 +470,10 @@
           <details class="accordion__item">
             <summary>¿Cuánto dura una sesión?</summary>
             <p>La duración varía según el tratamiento: una valoración simple toma menos tiempo que un tratamiento completo, suele estar entre 15 y 30 minutos, y puede llegar hasta 1 hora y 30 minutos.</p>
+          </details>
+          <details class="accordion__item">
+            <summary>¿Cada cuánto debo atenderme?</summary>
+            <p>Depende del estado de tus pies: cada 30 a 45 días si están sanos y cada 15 a 21 días si hay un problema en tratamiento o fisuras activas. <a href="articles/article_frecuencia_podologica.html" style="color:var(--color-accent);font-weight:600">Lee el artículo completo</a>.</p>
           </details>
           <details class="accordion__item">
             <summary>¿Puedo acudir si tengo una lesión o alteración en la piel?</summary>
