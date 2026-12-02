@@ -158,6 +158,9 @@
   }
   .info-card h3{ color:var(--color-text); font-size:1.1rem; margin:0 0 var(--space-1); }
   .info-card p{ margin:0; font-size:var(--fs-small); color:var(--color-text-soft); }
+  .info-grid--4{ grid-template-columns:1fr; }
+  @media (min-width:600px){ .info-grid--4{ grid-template-columns:repeat(2,1fr); } }
+  @media (min-width:1000px){ .info-grid--4{ grid-template-columns:repeat(4,1fr); } }
   .article-alert{ border-left:4px solid var(--color-accent); padding-left:var(--space-3); }
 
   /* Ficha del producto */
@@ -357,18 +360,6 @@
                 estado de la piel, la evolución de las fisuras y la necesidad de adaptar los cuidados podológicos.
               </p>
             </div>
-
-<hr class="article-divider">
-
-        <!-- 4. Uñas encarnadas -->
-        <section class="article-section" aria-labelledby="grietas">
-          <div class="article-grid">
-            <div>
-              <h2 id="grietas">3. Uñas con tendencia a encarnarse o en corrección</h2>
-              <p>
-                Las uñas encarnadas se les recomienda a los pacientes checar la evolución cada 15 días o al mes. 
-              </p>
-
             <figure class="article-figure">
               <img src="../assets/img/griet2.webp"
                    srcset="../assets/img/griet2-400.webp 400w, ../assets/img/griet2-600.webp 600w, ../assets/img/griet2.webp 960w"
@@ -385,6 +376,32 @@
           <p class="article-links">
             Lee también <a href="article_talones.html">Talones agrietados desde adentro</a>.
           </p>
+        </section>
+
+        <hr class="article-divider">
+
+        <!-- 4. Uñas encarnadas -->
+        <section class="article-section" aria-labelledby="encarnadas">
+          <div class="article-grid article-grid--reverse">
+            <figure class="article-figure">
+              <img src="../assets/img/encarn.webp"
+                   srcset="../assets/img/encarn-400.webp 400w, ../assets/img/encarn-600.webp 600w, ../assets/img/encarn.webp 720w"
+                   sizes="(max-width: 760px) 100vw, 560px"
+                   alt="Valoración de un dedo del pie con molestia en la uña"
+                   width="720" height="1280" loading="lazy" decoding="async">
+              <figcaption>Control de la evolución de una uña encarnada</figcaption>
+            </figure>
+            <div>
+              <h2 id="encarnadas">4. Uñas con tendencia a encarnarse o en corrección</h2>
+              <p>
+                En las uñas encarnadas se recomienda a los pacientes revisar la evolución
+                <strong>cada 15 días o al mes</strong>.
+              </p>
+              <p class="article-links">
+                Lee también <a href="article_encarnadas.html">Uñas encarnadas</a>.
+              </p>
+            </div>
+          </div>
         </section>
 
         <hr class="article-divider">
@@ -420,7 +437,7 @@
         <!-- Resumen -->
         <section class="article-section" aria-labelledby="mensaje">
           <h2 id="mensaje">Recuerda</h2>
-          <div class="info-grid">
+          <div class="info-grid info-grid--4">
             <div class="info-card">
               <h3>30–45 días</h3>
               <p>Mantenimiento de pies sanos.</p>
@@ -432,6 +449,10 @@
             <div class="info-card">
               <h3>15–21 días</h3>
               <p>Seguimiento de fisuras activas.</p>
+            </div>
+            <div class="info-card">
+              <h3>15–30 días</h3>
+              <p>Control de uñas encarnadas o en corrección.</p>
             </div>
           </div>
           <p class="article-alert" style="margin-top:var(--space-4)">
