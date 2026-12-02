@@ -218,6 +218,9 @@
   /* Variante para imágenes horizontales (radiografías didácticas) */
   .case-grid--wide .article-figure img{ aspect-ratio:3 / 2; }
   .article-note{ font-size:var(--fs-small); color:var(--color-text-muted); }
+
+  /* Imagen vertical de pies sanos: centra el recorte en los dedos y las uñas */
+  .article-figure img.img-sanos{ object-position:50% 62%; }
 </style>
 </head>
 
@@ -289,19 +292,32 @@
 
         <!-- 1. Pies sanos -->
         <section class="article-section" aria-labelledby="sanos">
-          <h2 id="sanos">1. Pies sanos: mantenimiento y prevención</h2>
-          <p>
-            Si tus pies no presentan alteraciones importantes y solamente necesitas corte de uñas, limpieza y eliminación de
-            pequeñas acumulaciones de hiperqueratosis (durezas), lo recomendable es realizar un servicio aproximadamente
-            <strong>cada 30 a 45 días</strong>.
-          </p>
-          <p>
-            Este intervalo permite mantener las uñas correctamente cuidadas y cortadas, controlar la acumulación de durezas y revisar el
-            estado general de la piel. Dependiendo de las características de cada pie, este período puede ampliarse.
-          </p>
-          <p class="article-links">
-            Lee también <a href="article_durezas.html">Durezas, grietas y resequedad</a>.
-          </p>
+          <div class="article-grid">
+            <div>
+              <h2 id="sanos">1. Pies sanos: mantenimiento y prevención</h2>
+              <p>
+                Si tus pies no presentan alteraciones importantes y solamente necesitas corte de uñas, limpieza y eliminación de
+                pequeñas acumulaciones de hiperqueratosis (durezas), lo recomendable es realizar un servicio aproximadamente
+                <strong>cada 30 a 45 días</strong>.
+              </p>
+              <p>
+                Este intervalo permite mantener las uñas correctamente cuidadas y cortadas, controlar la acumulación de durezas y revisar el
+                estado general de la piel. Dependiendo de las características de cada pie, este período puede ampliarse.
+              </p>
+              <p class="article-links">
+                Lee también <a href="article_durezas.html">Durezas, grietas y resequedad</a>.
+              </p>
+            </div>
+            <figure class="article-figure">
+              <img class="img-sanos"
+                   src="../assets/img/sanos.webp"
+                   srcset="../assets/img/sanos-400.webp 400w, ../assets/img/sanos-600.webp 600w, ../assets/img/sanos.webp 864w"
+                   sizes="(max-width: 760px) 100vw, 560px"
+                   alt="Pies sanos con uñas cuidadas y piel hidratada"
+                   width="864" height="1821" loading="lazy" decoding="async">
+              <figcaption>Pies sanos: uñas cuidadas y piel en buen estado</figcaption>
+            </figure>
+          </div>
         </section>
 
         <!-- 2. Onicomicosis -->
