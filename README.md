@@ -17,13 +17,14 @@ Sitio web estático (HTML + CSS, con JavaScript solo donde aporta valor) de **Be
 | `estetica.html` | Servicios estéticos (hidratación, pedicura, terapia y masajes), combos y opiniones |
 | `sobre-nosotros.html` | Sobre BeautyPod y la especialista |
 | `digital_card.html` | Tarjeta de presentación digital de la especialista |
+| `club/club.html` | Programa de fidelidad Club BeautyPod |
 | `blog.html` | Biblioteca de artículos con buscador y filtros por tema |
-| `articles/` | Doce artículos: hongos, uñas encarnadas, durezas, grietas, callosidades, antifúngicos, cremas, talones y calzado para entrenar |
+| `articles/` | 24 artículos sobre podología, cuidados de las uñas y los pies, tratamientos y calzado |
 | `tienda.html` | Productos y recomendaciones, con pedido por WhatsApp |
 | `robots.txt` | Reglas para buscadores |
-| `sitemap.xml` | Mapa del sitio (todas las páginas y los 12 artículos) |
+| `sitemap.xml` | Mapa del sitio (páginas públicas y los 24 artículos) |
 | `llms.txt` | Resumen del sitio para asistentes de IA y modelos de lenguaje |
-| `google2fcfd2d2203d5d6a.html` | Verificación de Google Search Console (archivo HTML, no etiqueta meta) |
+| `googlee451088b42ad0bdb.html` | Verificación de Google Search Console (archivo HTML, no etiqueta meta) |
 
 > Los nombres de archivo deben coincidir con los enlaces del menú y del sitemap. Si renombras uno, actualiza ambos.
 
@@ -38,10 +39,14 @@ Web/
 ├── digital_card.html
 ├── blog.html
 ├── tienda.html
-├── google2fcfd2d2203d5d6a.html
+├── googlee451088b42ad0bdb.html
 ├── robots.txt
 ├── sitemap.xml
 ├── llms.txt
+├── club/
+│   ├── club.html
+│   ├── especialista.html
+│   └── tarjeta.html
 ├── articles/
 │   ├── article_antifungicos.html
 │   ├── article_callovph.html
